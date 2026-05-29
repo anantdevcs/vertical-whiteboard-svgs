@@ -1,0 +1,76 @@
+<svg width="100%" viewBox="0 0 540 960" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="rough-paper">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="5" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" />
+    </filter>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#FAF9F5" />
+
+  <!-- Title -->
+  <text x="270" y="140" text-anchor="middle" font-size="26" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#1E1E1E">The Business Reflects Leadership</text>
+
+  <!-- Top: The Leader -->
+  <g transform="translate(0, 40)">
+    <circle cx="270" cy="180" r="22" fill="none" stroke="#1E1E1E" stroke-width="2.5" />
+    <circle cx="278" cy="176" r="2" fill="#1E1E1E" />
+    <circle cx="262" cy="176" r="2" fill="#1E1E1E" />
+    <path d="M260 192 Q270 198 280 192" fill="none" stroke="#1E1E1E" stroke-width="2" />
+    <line x1="270" y1="202" x2="270" y2="260" stroke="#1E1E1E" stroke-width="2.5" />
+    <line x1="270" y1="220" x2="235" y2="245" stroke="#1E1E1E" stroke-width="2.5" />
+    <line x1="270" y1="220" x2="305" y2="245" stroke="#1E1E1E" stroke-width="2.5" />
+    <line x1="270" y1="260" x2="250" y2="305" stroke="#1E1E1E" stroke-width="2.5" />
+    <line x1="270" y1="260" x2="290" y2="305" stroke="#1E1E1E" stroke-width="2.5" />
+    <text x="270" y="145" text-anchor="middle" font-size="14" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#1E1E1E">Leader</text>
+  </g>
+
+  <!-- Middle: The Horizontal Mirror -->
+  <rect x="130" y="380" width="280" height="15" rx="4" fill="#B5D4F4" stroke="#0C447C" stroke-width="2" />
+
+  <!-- Bottom: The Reflection (Your Business) -->
+  <g transform="translate(110, 420)">
+    <rect x="0" y="0" width="320" height="180" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="2.5" />
+    <text x="160" y="30" text-anchor="middle" font-size="14" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#085041">Reflection: Your Business</text>
+    
+    <!-- Happy team figures inside reflection -->
+    <!-- Person 1 -->
+    <circle cx="80" cy="100" r="14" fill="none" stroke="#0F6E56" stroke-width="2" />
+    <line x1="80" y1="114" x2="80" y2="150" stroke="#0F6E56" stroke-width="2" />
+    <line x1="80" y1="125" x2="65" y2="115" stroke="#0F6E56" stroke-width="2" />
+    <line x1="80" y1="125" x2="95" y2="115" stroke="#0F6E56" stroke-width="2" />
+    
+    <!-- Person 2 -->
+    <circle cx="160" cy="90" r="16" fill="none" stroke="#0F6E56" stroke-width="2" />
+    <line x1="160" y1="106" x2="160" y2="145" stroke="#0F6E56" stroke-width="2" />
+    <line x1="160" y1="115" x2="140" y2="105" stroke="#0F6E56" stroke-width="2" />
+    <line x1="160" y1="115" x2="180" y2="105" stroke="#0F6E56" stroke-width="2" />
+
+    <!-- Person 3 -->
+    <circle cx="240" cy="100" r="14" fill="none" stroke="#0F6E56" stroke-width="2" />
+    <line x1="240" y1="114" x2="240" y2="150" stroke="#0F6E56" stroke-width="2" />
+    <line x1="240" y1="125" x2="225" y2="115" stroke="#0F6E56" stroke-width="2" />
+    <line x1="240" y1="125" x2="255" y2="115" stroke="#0F6E56" stroke-width="2" />
+  </g>
+
+  <!-- Bottom-most: Factors stacked vertically -->
+  <!-- Leadership (Green) -->
+  <g transform="translate(170, 630)">
+    <rect x="0" y="0" width="200" height="45" rx="6" fill="#E1F5EE" stroke="#0F6E56" stroke-width="2" />
+    <text x="100" y="27" text-anchor="middle" font-size="14" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#085041">Leadership ✓</text>
+  </g>
+
+  <!-- Branding (Crossed out) -->
+  <g transform="translate(170, 695)">
+    <rect x="0" y="0" width="200" height="45" rx="6" fill="#F7C1C1" stroke="#E24B4A" stroke-width="2" />
+    <text x="100" y="27" text-anchor="middle" font-size="14" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#A32D2D">Branding ✗</text>
+    <line x1="15" y1="8" x2="185" y2="37" stroke="#E24B4A" stroke-width="2" />
+  </g>
+
+  <!-- Marketing (Crossed out) -->
+  <g transform="translate(170, 760)">
+    <rect x="0" y="0" width="200" height="45" rx="6" fill="#F7C1C1" stroke="#E24B4A" stroke-width="2" />
+    <text x="100" y="27" text-anchor="middle" font-size="14" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#A32D2D">Marketing ✗</text>
+    <line x1="15" y1="8" x2="185" y2="37" stroke="#E24B4A" stroke-width="2" />
+  </g>
+</svg>

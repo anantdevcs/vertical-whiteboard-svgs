@@ -1,0 +1,45 @@
+<svg width="100%" viewBox="0 0 540 960" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="rough-paper">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="5" result="noise" />
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" />
+    </filter>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#FAF9F5" />
+
+  <!-- Title -->
+  <text x="270" y="140" text-anchor="middle" font-size="26" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#1E1E1E">Disciplined &amp; Sharp Systems</text>
+
+  <!-- Top: Crossed Out Hype Cloud -->
+  <g transform="translate(170, 180)">
+    <!-- Cloud Path -->
+    <path d="M 50 40 A 20 20 0 0 1 70 10 A 25 25 0 0 1 120 10 A 20 20 0 0 1 140 40 A 15 15 0 0 1 130 60 L 60 60 A 15 15 0 0 1 50 40 Z" fill="#F7C1C1" stroke="#E24B4A" stroke-width="2" />
+    <text x="95" y="42" text-anchor="middle" font-size="14" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#A32D2D">Hype</text>
+    <!-- Red Cross -->
+    <line x1="45" y1="5" x2="145" y2="65" stroke="#E24B4A" stroke-width="3" />
+    <line x1="145" y1="5" x2="45" y2="65" stroke="#E24B4A" stroke-width="3" />
+  </g>
+
+  <!-- Center: Sturdy Gold Shield -->
+  <g transform="translate(0, 40)">
+    <path d="M 140 260 L 400 260 C 400 360, 370 440, 270 490 C 170 440, 140 360, 140 260 Z" fill="#FAC775" stroke="#854F0B" stroke-width="3.5" />
+    
+    <!-- Quadrant Dividers -->
+    <line x1="270" y1="260" x2="270" y2="490" stroke="#854F0B" stroke-width="2" />
+    <line x1="140" y1="360" x2="400" y2="360" stroke="#854F0B" stroke-width="2" />
+
+    <!-- Texts in Quadrants -->
+    <text x="205" y="310" text-anchor="middle" font-size="11" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#854F0B">Transparent</text>
+    <text x="335" y="310" text-anchor="middle" font-size="11" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#854F0B">Disciplined</text>
+    <text x="205" y="415" text-anchor="middle" font-size="11" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#854F0B">Supportive</text>
+    <text x="335" y="405" text-anchor="middle" font-size="10" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#854F0B">Operationally</text>
+    <text x="335" y="425" text-anchor="middle" font-size="11" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#854F0B">Sharp</text>
+  </g>
+
+  <!-- Bottom: Strong Ending Statement -->
+  <g transform="translate(0, 680)">
+    <text x="270" y="30" text-anchor="middle" font-size="24" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#085041">LEADERSHIP &gt; HYPE</text>
+    <text x="270" y="70" text-anchor="middle" font-size="15" font-family="Architects Daughter, sans-serif" font-weight="bold" fill="#1E1E1E">Real systems matter more than hype ever will.</text>
+  </g>
+</svg>
